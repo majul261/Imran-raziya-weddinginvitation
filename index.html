@@ -12,41 +12,27 @@ img{width:100%;max-width:600px;border-radius:20px;border:5px solid #fff;box-shad
 .card{margin:20px;padding:25px;border:2px solid #d8c8ff;border-radius:20px;background:#f8f3ff}
 .btn{display:inline-block;background:#6d28d9;color:#fff;padding:14px 28px;border-radius:30px;text-decoration:none;font-size:18px;margin:10px}
 #count{font-size:28px;font-weight:bold}
+#openPage{position:fixed;top:0;left:0;width:100%;height:100%;background:linear-gradient(#5b2ea6,#b9a5e8);display:flex;flex-direction:column;justify-content:center;align-items:center;z-index:99;color:#fff}
+#openPage h1{color:#fff;font-size:38px}
+#main{display:none}
+input{padding:12px;width:80%;max-width:350px;border-radius:10px;border:2px solid #d8c8ff;font-size:16px;margin:8px}
 </style>
 </head>
 <body>
+
+<!-- FIRST PAGE - TAP TO OPEN -->
+<div id="openPage">
+<p>✦ Bismillahir Rahmanir Raheem ✦</p>
+<h1>Shaik Imran</h1>
+<p>❤️</p>
+<h1>Noor E Ayeen</h1>
+<p>26 - December - 2026</p>
+<p style="font-size:60px">💌</p>
+<button onclick="openInvite()" style="background:#fff;color:#5b2ea6;padding:16px 35px;border:none;border-radius:30px;font-size:20px;font-weight:bold">Tap To Open Invitation</button>
+</div>
+
+<!-- MAIN INVITATION -->
+<div id="main">
 <div class="cover">
 <p>✦ Bismillahir Rahmanir Raheem ✦</p>
-<p>With the blessings of Almighty Allah</p>
-<h2>The Wedding Of</h2>
-<h1>Shaik Imran</h1>
-<h2>❤️</h2>
-<h1>Noor E Ayeen</h1>
-<p>26 - December - 2026 | Saturday</p>
-<img src="couple.jpg">
-<p><b>Countdown to our Big Day</b></p>
-<div id="count"></div>
-</div>
-<div class="card">
-<h2>📍 Venue</h2>
-<h3>Rajarani Mahal</h3>
-<p>Rayachoti Road, Kadapa</p>
-<a class="btn" href="https://www.google.com/maps/search/?api=1&query=Rajarani+Mahal+Rayachoti+Road+Kadapa">📍 Get Directions</a>
-<a class="btn" href="https://wa.me/91XXXXXXXXXX?text=Assalamualaikum!%20We%20will%20attend%20Imran%20%26%20Noor%20Wedding">💬 RSVP on WhatsApp</a>
-</div>
-<div class="card">
-<p>“And We created you in pairs”<br>- Quran 78:8</p>
-<p>Your presence and duas are the greatest gift.<br>Please join us to celebrate our Nikah.</p>
-<h3>- Imran & Noor -</h3>
-</div>
-<script>
-var d = new Date("Dec 26, 2026 00:00:00").getTime();
-setInterval(function(){
-var n = new Date().getTime(); var diff = d-n;
-var days = Math.floor(diff/(1000*60*60*24));
-var hrs = Math.floor((diff%(1000*60*60*24))/(1000*60*60));
-document.getElementById("count").innerHTML = days+" Days : "+hrs+" Hours Left";
-},1000);
-</script>
-</body>
-</html>
+<p>With the blessings
